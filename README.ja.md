@@ -13,10 +13,13 @@ AIが解決策を提案し、コードを書きます。私は実際に使って
 ### 🧩 主なプロジェクト
 
 [**T3 Code Project Session**](https://github.com/LEESEOBAEK/t3-code-project-session)  
+案内言語 · 🇰🇷 韓国語  
 T3 Codeでプロジェクトの目標に合わせて複数のAIエージェントに役割を割り振り、作業を調整するツールです。
 
 [**Agent Switch**](https://github.com/LEESEOBAEK/agent-switch)  
+表示言語 · 🇰🇷 韓国語 · 🇺🇸 英語  
 プロジェクトごとのAIエージェントへの指示を、画面上の操作やコマンドラインで切り替えられます。
 
 [**UX/UI Design Dictionary**](https://leeseobaek.github.io/ux-ui-design-dictionary/)  
+辞典の言語 · 🇰🇷 韓国語  
 画面のサンプルを実際に操作しながら、UX/UIの用語を学べるデザイン用語集です。[リポジトリを見る](https://github.com/LEESEOBAEK/ux-ui-design-dictionary)

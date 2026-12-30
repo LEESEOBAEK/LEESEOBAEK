@@ -13,10 +13,13 @@ AI 负责提出方案和编写代码，我亲自试用，再决定哪些地方�
 ### 🧩 代表项目
 
 [**T3 Code Project Session**](https://github.com/LEESEOBAEK/t3-code-project-session)  
+使用指导语言 · 🇰🇷 韩语  
 在 T3 Code 中，根据项目目标为多个 AI 智能体分配角色，协调各自的工作。
 
 [**Agent Switch**](https://github.com/LEESEOBAEK/agent-switch)  
+界面语言 · 🇰🇷 韩语 · 🇺🇸 英语  
 通过图形界面或命令行，切换不同项目的 AI 智能体工作指令。
 
 [**UX/UI Design Dictionary**](https://leeseobaek.github.io/ux-ui-design-dictionary/)  
+词典语言 · 🇰🇷 韩语  
 一本交互式设计词典，通过实际操作界面示例，帮助读者理解 UX/UI 术语。[查看代码仓库](https://github.com/LEESEOBAEK/ux-ui-design-dictionary)

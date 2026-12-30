@@ -18,13 +18,16 @@ I work with AI to build tools for repetitive tasks. I define the problem, decide
 ### 🧩 프로젝트 · Selected projects
 
 [**T3 Code Project Session**](https://github.com/LEESEOBAEK/t3-code-project-session)  
+안내 언어 · Guidance · 🇰🇷 한국어 / Korean  
 프로젝트 목표에 맞춰 여러 AI 에이전트의 역할을 나누고 작업을 조율합니다.  
 Coordinate AI agents around a shared project goal in T3 Code.
 
 [**Agent Switch**](https://github.com/LEESEOBAEK/agent-switch)  
+화면 언어 · Interface · 🇰🇷 한국어 / Korean · 🇺🇸 영어 / English  
 프로젝트마다 필요한 AI 작업 지침을 화면이나 명령줄에서 전환합니다.  
 Switch between project-specific agent instructions in a visual interface or from the command line.
 
 [**UX/UI Design Dictionary**](https://leeseobaek.github.io/ux-ui-design-dictionary/)  
+사전 언어 · Dictionary · 🇰🇷 한국어 / Korean  
 화면 예시를 직접 조작하며 UX/UI 용어를 익히는 디자인 사전입니다.  
 Explore UX/UI terms through interactive examples. [View repository](https://github.com/LEESEOBAEK/ux-ui-design-dictionary)
