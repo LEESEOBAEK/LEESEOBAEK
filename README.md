@@ -1,5 +1,7 @@
 # 🇰🇷 LEESEOBAEK · AI Product Builder
 
+[🇰🇷 한국어](https://github.com/LEESEOBAEK/LEESEOBAEK/blob/main/README.md#-소개) · [🌐 English](https://github.com/LEESEOBAEK/LEESEOBAEK/blob/main/README.md#-about-me) · [🇯🇵 日本語](https://github.com/LEESEOBAEK/LEESEOBAEK/blob/main/README.ja.md) · [🇨🇳 简体中文](https://github.com/LEESEOBAEK/LEESEOBAEK/blob/main/README.zh-CN.md)
+
 **서비스 기획 · AI 워크플로우 설계 · 업무 자동화**  
 Product planning · AI workflow design · Task automation
 
